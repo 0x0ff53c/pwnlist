@@ -274,6 +274,9 @@ body {
 
 .hero-kicker {
   margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
 }
 
 .hero-kicker-link {
